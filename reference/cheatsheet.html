@@ -1,106 +1,37 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Impeccable cheat sheet: before and after · Learn Impeccable</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Impeccable, in plain English</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/impeccable.css">
+<link rel="stylesheet" href="../assets/guide.css">
 </head>
-<body class="sheet">
-<main class="page">
-
-<header class="masthead">
-  <h1>Impeccable cheat sheet</h1>
-  <p class="dek">Tell your AI what to fix in one line. Here's what each word does, with real before and after pictures.</p>
-  <ul class="facts"><li><a href="../index.html">Course home</a></li><li><a href="../lessons/0001-command-plus-target.html">Lesson 1</a></li><li><a href="../diagrams/impeccable-workflow.html">Step-by-step map</a></li></ul>
-</header>
-
-<section>
-  <h2>Say it in one line</h2>
-  <div class="formula" role="img" aria-label="/impeccable, then what to do, then which part. Example: /impeccable clarify the PO form errors">
-    <div class="tok"><span>Start with</span><b>/impeccable</b></div><div class="plus" aria-hidden="true">+</div>
-    <div class="tok hot"><span>What to do</span><b>clarify</b></div><div class="plus" aria-hidden="true">+</div>
-    <div class="tok grow"><span>Which part</span><b>the PO form errors</b></div>
-  </div>
-  <p class="note">Not sure which word? Just say the problem in your own words: <code>/impeccable the orders table feels messy</code>. In Codex, start with <code>$impeccable</code>.</p>
+<body>
+<div class="shell">
+<header class="top"><a href="../index.html">Learn Impeccable</a><nav aria-label="Course"><a href="../lessons/0001-command-plus-target.html">Lesson 1</a><a href="../diagrams/impeccable-workflow.html">Workflow map</a></nav></header>
+<main>
+<header class="intro"><h1>Make the right request.</h1><p>See the results. Find your problem. Get the words to give your AI.</p></header>
+<div class="view-tabs" role="tablist" aria-label="Guide views"><button id="tab-examples" role="tab" aria-controls="examples" aria-selected="true">See real website examples</button><button id="tab-commands" role="tab" aria-controls="commands" aria-selected="false" tabindex="-1">Find a command</button></div>
+<section id="examples" role="tabpanel" aria-labelledby="tab-examples">
+<div class="section-head"><div><h2>Beyond a tiny sample card.</h2><p>Real website outputs from the official Impeccable gallery.</p></div><label for="case-select">Choose an example<select id="case-select"></select></label></div>
+<div id="case-brief"></div>
+<div class="compare-tools"><div class="switch" role="group" aria-label="Which website to show"><button data-state="without" aria-pressed="false">Without Impeccable</button><button data-state="with" aria-pressed="true">With Impeccable</button></div><label class="side-option"><input id="side-by-side" type="checkbox">Side by side</label></div>
+<div id="case-pictures" class="case-pictures"></div>
+<div id="case-notes" class="case-notes"></div>
+<p class="evidence-note">A fair reading: these are separate builds from the same brief, not one page edited by a single command. Selected run 1 from each group. The whole workflow matters; a command is not a magic filter.</p>
+<div class="bridge"><div><h3>How do I ask for something like this?</h3><p>Start by describing your page, your audience and what they need to do.</p></div><button id="start-design" class="primary">Show me the request</button></div>
 </section>
-
-<section>
-  <h2>Same AI, same request</h2>
-  <p>A guesthouse website, built by the same AI model from the same brief. Left: no Impeccable. Right: with it.<sup><a href="https://github.com/pbakaus/impeccable">1</a></sup></p>
-  <div class="pair">
-    <figure><img src="../media/villa-without.webp" alt="Without Impeccable: cream page, thin serif headline, pill buttons, flat cartoon pictures in rounded cards" loading="lazy"><figcaption><b>Without</b>The usual AI look: cream page, thin fancy font, round buttons.</figcaption></figure>
-    <figure class="after"><img src="../media/villa-with.webp" alt="With Impeccable: a full-width night picture of the villa above the sea, strong headline" loading="lazy"><figcaption><b>With Impeccable</b>One strong picture of the house at night. It feels like a real place.</figcaption></figure>
-  </div>
+<section id="commands" role="tabpanel" aria-labelledby="tab-commands" hidden>
+<div class="finder">
+<aside class="command-nav" aria-label="Find a command"><label for="command-search">What feels wrong?</label><input id="command-search" type="search" placeholder="Try: phone, messy, words…" autocomplete="off"><label for="command-select" class="mobile-label">Choose a command</label><select id="command-select"></select><div id="command-list"></div><p class="small">No need to memorise all 24. Start with <b>critique</b>, then fix one thing.</p></aside>
+<article id="command-detail" aria-live="polite"></article>
+</div>
 </section>
-
-<section>
-  <h2>Pick a word, see the change</h2>
-  <p class="note">Tap a word. Drag the orange line to compare. Words with a ▸ also have a short video. The pictures show the same sample card from <a href="https://impeccable.style/">impeccable.style</a> after each command.</p>
-  <div class="panel"><div data-ba="viewer" data-start="bolder"></div></div>
-</section>
-
-<section>
-  <h2>Find your problem</h2>
-  <p class="note">Start from what's wrong. Tap a card to see its before and after above.</p>
-  <div data-ba="gallery"></div>
-</section>
-
-<section>
-  <h2>Use it like an expert</h2>
-  <ol class="habits">
-    <li><b>Set up once per app</b><span>Run <code>/impeccable init</code>. It asks who uses the app and saves the answers, so every later fix fits your users.</span></li>
-    <li><b>Ask first, fix second</b><span><code>critique</code> tells you what's wrong, most important first. Then you choose what to fix.</span></li>
-    <li><b>One word, one part</b><span>"<code>layout</code> the orders table" works better than "make the whole app nicer".</span></li>
-    <li><b>Small steps on the loud scale</b><span>Too plain? <code>bolder</code>. Too much? <code>quieter</code>. Move one step at a time.</span></li>
-    <li><b>Before launch: check, then tidy</b><span><code>audit</code> finds bugs (fix the P0s first), then <code>polish</code> for the final tidy.</span></li>
-  </ol>
-</section>
-
-<section>
-  <h2>How loud should it be?</h2>
-  <div class="panel"><div data-diagram="dial"></div></div>
-  <p class="note">A rough guide. Most app screens live in the middle. Save <code>overdrive</code> for a showcase page.</p>
-</section>
-
-<section>
-  <h2>Two ways to check</h2>
-  <div class="compare">
-    <div><h3><code>critique</code></h3><ul><li>Use when it feels off and you don't know why</li><li>Says what's confusing or ugly</li><li>Lists the top fixes first</li></ul></div>
-    <div><h3><code>audit</code></h3><ul><li>Use before you launch</li><li>Checks phones, colour contrast, speed</li><li>Ranks bugs P0 (urgent) to P3</li></ul></div>
-  </div>
-  <p class="note">Both only report. Nothing in your app changes until you ask for a fix.</p>
-  <h3>What P0 to P3 mean</h3>
-  <div class="ladder">
-    <div class="p0"><b>P0</b><span>People can't finish the task</span><em>Fix now</em></div>
-    <div><b>P1</b><span>Hard to use, or fails people with poor eyesight</span><em>Before launch</em></div>
-    <div><b>P2</b><span>Small problem, there's a way around it</span><em>Next round</em></div>
-    <div><b>P3</b><span>Tiny detail</span><em>Later</em></div>
-  </div>
-</section>
-
-<section>
-  <h2>Set up once</h2>
-  <div class="ladder">
-    <div><b>1</b><span>In the app's folder, run <code>npx impeccable install</code>. Say yes to the "hook": it checks every change automatically.</span><em>Once</em></div>
-    <div><b>2</b><span>Restart Claude Code, then type <code>/impeccable init</code> and answer its questions</span><em>Once</em></div>
-    <div><b>3</b><span>Happy with the current look? <code>/impeccable document</code> saves it</span><em>Once</em></div>
-    <div><b>4</b><span>Something not working? <code>/impeccable doctor</code></span><em>If needed</em></div>
-  </div>
-</section>
-
-<footer class="sources">
-  <b>Sources and pictures</b>
-  <ol>
-    <li><a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable README</a>: guesthouse before and after pictures, command list (Apache 2.0)</li>
-    <li><a href="https://impeccable.style/">impeccable.style</a>: the "Invite your team" sample card. Pictures and videos are screenshots of its live command demo, taken 7 Dec 2026.</li>
-    <li><a href="https://impeccable.style/docs">impeccable.style/docs</a>: critique, audit, context files</li>
-  </ol>
-</footer>
+<details class="help"><summary>New to Impeccable? Set it up once.</summary><ol><li>Ask your coding AI to install Impeccable in this app’s project. The official installer is <code>npx impeccable install</code>.</li><li>Run <code>/impeccable init</code> and answer its questions about your users.</li><li>Like the existing style? Run <code>/impeccable document</code> so future changes can match it.</li></ol><p>In Codex, use <code>$impeccable</code> instead of <code>/impeccable</code>. Nothing here changes your app: you copy a request and send it to your coding AI.</p></details>
 </main>
-<script src="../assets/impeccable.js"></script>
-<script src="../assets/beforeafter.js" data-media="../media/"></script>
+<footer><p>Made for learning, not affiliated with Impeccable.</p><p>Examples: <a href="https://impeccable.style/gallery/">official gallery</a>. Command details: <a href="https://impeccable.style/docs">official docs</a>. Small demos: screenshots from the homepage demo. Plain-English requests are our teaching examples, not the original build prompts.</p></footer>
+</div>
+<dialog id="zoom"><div class="zoom-bar"><p id="zoom-title"></p><button id="zoom-close">Close image</button></div><img id="zoom-image" src="../media/03-italian-restaurant-with.webp" alt=""></dialog>
+<script src="../assets/guide-data.js"></script><script src="../assets/guide.js"></script>
 </body>
 </html>

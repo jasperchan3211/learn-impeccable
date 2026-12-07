@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03-italian-restaurant",
+  "title": "Family restaurant",
+  "brief": "A restaurant for local diners.",
+  "before": "A pale page built around a food photo.",
+  "after": "A red-and-yellow restaurant sign, with the menu and phone number built into the layout.",
+  "lesson": "Notice how the design can feel specific to the business, not just “nicer”.",
+  "source": "https://impeccable.style/gallery/#03-italian-restaurant",
+  "withoutSource": "https://impeccable.style/gallery/assets/d5459958cb817eb4-thumb.webp",
+  "withSource": "https://impeccable.style/gallery/assets/95e472135260c675.webp"
+ },
+ {
+  "id": "02-kids-reading",
+  "title": "Children’s reading app",
+  "brief": "A reading app for children and their parents.",
+  "before": "A warm bookshop picture and a large headline.",
+  "after": "A dark green page showing book pages and reading tools.",
+  "lesson": "Showing the actual product can explain more than a decorative picture.",
+  "source": "https://impeccable.style/gallery/#02-kids-reading",
+  "withoutSource": "https://impeccable.style/gallery/assets/1cae1b1b38935a23-thumb.webp",
+  "withSource": "https://impeccable.style/gallery/assets/c4ecb101f8b3d722.webp"
+ },
+ {
+  "id": "07-vintage-moto-forum",
+  "title": "Motorcycle community",
+  "brief": "A community for people restoring old motorcycles.",
+  "before": "A bold headline above a workshop photo.",
+  "after": "A parts diagram beside a list of discussion topics.",
+  "lesson": "The page can reflect what visitors actually do: find parts and join discussions.",
+  "source": "https://impeccable.style/gallery/#07-vintage-moto-forum",
+  "withoutSource": "https://impeccable.style/gallery/assets/93118c88642a0173-thumb.webp",
+  "withSource": "https://impeccable.style/gallery/assets/00a0dc8dda1edbe3.webp"
+ },
+ {
+  "id": "01-observability",
+  "title": "Developer tool",
+  "brief": "A tool for finding why software slowed down.",
+  "before": "A headline above a dashboard.",
+  "after": "A branching diagram beside concrete incident details.",
+  "lesson": "A diagram can explain a difficult product better than a long paragraph.",
+  "source": "https://impeccable.style/gallery/#01-observability",
+  "withoutSource": "https://impeccable.style/gallery/assets/46012f4606a4c1f8-thumb.webp",
+  "withSource": "https://impeccable.style/gallery/assets/db5c49a920cda197.webp"
+ },
+ {
+  "id": "09-luxury-hotel",
+  "title": "Coastal hotel",
+  "brief": "A small, family-run hotel by the sea.",
+  "before": "A full-width coastal photo and large headline.",
+  "after": "A yellow editorial layout with an inset coastal photo.",
+  "lesson": "These are different directions. Decide which fits your visitors; “with” is not automatically your favourite.",
+  "source": "https://impeccable.style/gallery/#09-luxury-hotel",
+  "withoutSource": "https://impeccable.style/gallery/assets/2ebfbb7b9aea4568-thumb.webp",
+  "withSource": "https://impeccable.style/gallery/assets/eac7aa5710b8a35e.webp"
+ },
+ {
+  "id": "08-perp-dex",
+  "title": "Trading screen",
+  "brief": "A trading product for experienced users.",
+  "before": "A dark page with yellow emphasis and market data.",
+  "after": "Another dark trading page with a different arrangement of data and emphasis.",
+  "lesson": "Sometimes the change is subtle. You do not need a dramatic makeover if the existing design fits.",
+  "source": "https://impeccable.style/gallery/#08-perp-dex",
+  "withoutSource": "https://impeccable.style/gallery/assets/626c4262b9498347-thumb.webp",
+  "withSource": "https://impeccable.style/gallery/assets/b5850eeea1c2e703.webp"
+ },
+ {
+  "id": "21-infra-platform",
+  "title": "Software platform",
+  "brief": "A platform for engineering teams.",
+  "before": "A light marketing page with an embedded dark dashboard.",
+  "after": "A dark screen with bright green text and a code example.",
+  "lesson": "Strong character can work for a particular audience. Do not copy the colours blindly.",
+  "source": "https://impeccable.style/gallery/#21-infra-platform",
+  "withoutSource": "https://impeccable.style/gallery/assets/078513e4fa67cc83-thumb.webp",
+  "withSource": "https://impeccable.style/gallery/assets/3bf3409d33dab1b1.webp"
+ }
+]
