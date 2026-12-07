@@ -88,7 +88,8 @@
     }
     vidBtn.onclick = function () {
       if (video.hidden) {
-        video.src = M + current + '.mp4'; video.hidden = false; stage.hidden = true; range.hidden = true; video.play();
+        video.innerHTML = '<source src="' + M + current + '.webm" type="video/webm"><source src="' + M + current + '.mp4" type="video/mp4">';
+        video.load(); video.hidden = false; stage.hidden = true; range.hidden = true; video.play();
         vidBtn.textContent = 'Back to drag compare';
       } else show(current);
     };
