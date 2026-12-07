@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Impeccable cheat sheet · Learn Impeccable</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/impeccable.css">
+</head>
+<body class="sheet">
+<main class="page">
+
+<header class="masthead">
+  <h1>Impeccable cheat sheet</h1>
+  <p class="dek">One command, one narrow target. Review first, then fix one thing at a time.</p>
+  <ul class="facts"><li><a href="../index.html">Course home</a></li><li><a href="../lessons/0001-command-plus-target.html">Lesson 1</a></li><li><a href="../diagrams/impeccable-workflow.html">Interactive map</a></li></ul>
+</header>
+
+<section>
+  <h2>The formula</h2>
+  <div class="formula" role="img" aria-label="/impeccable plus command plus one narrow target">
+    <div class="tok"><span>Call</span><b>/impeccable</b></div><div class="plus" aria-hidden="true">+</div>
+    <div class="tok hot"><span>Command</span><b>clarify</b></div><div class="plus" aria-hidden="true">+</div>
+    <div class="tok grow"><span>One narrow target</span><b>the PO form errors</b></div>
+  </div>
+  <p class="note">Codex: <code>$impeccable</code>. Pin a favourite: <code>/impeccable pin audit</code> gives you <code>/audit</code>.</p>
+</section>
+
+<section>
+  <h2>Every command</h2>
+  <div data-diagram="cmdmap" data-detail></div>
+</section>
+
+<section>
+  <h2>How loud? The steer dial</h2>
+  <div class="panel"><div data-diagram="dial"></div></div>
+  <p class="note">A rough guide, not an official scale. Start one step from where you are; jump to <code>overdrive</code> only for showcase pages.</p>
+</section>
+
+<section>
+  <h2>critique or audit?</h2>
+  <div class="compare">
+    <div><h3><code>critique</code></h3><ul><li>Feels generic, confusing, hard to use</li><li>Design quality + usability scores</li><li>Ranks what to fix first</li><li>Use while work is still taking shape</li></ul></div>
+    <div><h3><code>audit</code></h3><ul><li>Does it hold up in real use?</li><li>Accessibility, speed, theming, phones</li><li>Findings ranked P0 to P3</li><li>Use before release</li></ul></div>
+  </div>
+  <p class="note">Both only report. Neither changes your code.</p>
+  <h3>Audit priorities</h3>
+  <div class="ladder">
+    <div class="p0"><b>P0</b><span>Blocking: someone can't finish the task</span><em>Fix now</em></div>
+    <div><b>P1</b><span>Major difficulty or accessibility failure</span><em>Before release</em></div>
+    <div><b>P2</b><span>Minor, with a workable alternative</span><em>Next pass</em></div>
+    <div><b>P3</b><span>Polish, little effect on use</span><em>Later</em></div>
+  </div>
+</section>
+
+<section>
+  <h2>Context files</h2>
+  <div class="compare">
+    <div><h3>PRODUCT.md</h3><ul><li>Written by <code>init</code></li><li>Who uses it, what they must do, limits</li><li>Every command reads it</li></ul></div>
+    <div><h3>DESIGN.md</h3><ul><li>Written by <code>document</code></li><li>Your current colours, fonts, components</li><li>Keeps changes on-brand</li></ul></div>
+  </div>
+</section>
+
+<section>
+  <h2>Three ways to run the detector</h2>
+  <div class="ways">
+    <div><b>In your agent</b><p>Design hook checks every UI edit. Say yes at install.</p><code>hermes plugins enable impeccable-design-hook</code></div>
+    <div><b>In the terminal</b><p>No agent needed. Point at a folder or a live URL.</p><code>npx impeccable detect src/</code></div>
+    <div><b>In the browser</b><p>Chrome extension overlays findings on any page.</p><code>Chrome Web Store: Impeccable</code></div>
+  </div>
+</section>
+
+<section>
+  <h2>Set up</h2>
+  <div class="ladder">
+    <div><b>1</b><span>In the project folder: <code>npx impeccable install</code>, accept the hook</span><em>Once</em></div>
+    <div><b>2</b><span>Reload the agent, then <code>/impeccable init</code></span><em>Once</em></div>
+    <div><b>3</b><span>Existing look to keep? <code>/impeccable document</code></span><em>Once</em></div>
+    <div><b>4</b><span>Something broken? <code>/impeccable doctor</code></span><em>As needed</em></div>
+  </div>
+</section>
+
+<footer class="sources">
+  <b>Sources</b>
+  <ol>
+    <li><a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable README</a></li>
+    <li><a href="https://impeccable.style/docs">impeccable.style/docs</a>: critique, audit, context files, hooks, detector</li>
+  </ol>
+</footer>
+</main>
+<script src="../assets/impeccable.js"></script>
+</body>
+</html>

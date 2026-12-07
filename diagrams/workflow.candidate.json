@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "From \"this screen feels off\" to shipped, with Impeccable",
+    "locale": "en",
+    "quality_profile": "showcase",
+    "feedback_links": false,
+    "output": "diagrams/impeccable-workflow.html",
+    "legend": {
+      "entries": {
+        "external": { "label": "You decide" },
+        "database": { "label": "Context file, written once" },
+        "backend": { "label": "Impeccable command" },
+        "security": { "label": "Automatic or release check" }
+      }
+    }
+  },
+  "lanes": [
+    { "id": "you", "label": "You" },
+    { "id": "imp", "label": "Impeccable in your agent" },
+    { "id": "checks", "label": "Checks", "variant": "exception" }
+  ],
+  "phases": [
+    { "id": "setup", "label": "Set up once", "fromCol": 0, "toCol": 1 },
+    { "id": "review", "label": "Find what is wrong", "fromCol": 2, "toCol": 3, "variant": "emphasis" },
+    { "id": "fix", "label": "Fix, check, ship", "fromCol": 4, "toCol": 5 }
+  ],
+  "mainPath": ["spot", "context", "critique", "pick", "edits", "hook", "audit", "polish", "ship"],
+  "nodes": [
+    { "id": "spot", "lane": "you", "col": 0, "type": "external", "icon": "person", "label": "Spot a problem", "sublabel": "orders table feels messy", "explanation": "Start from a real complaint about one screen, for example the orders table on fulfil.jaserie.com. A narrow target gets a better result than the whole app." },
+    { "id": "context", "lane": "imp", "col": 1, "type": "database", "label": "/impeccable init", "sublabel": "writes PRODUCT.md", "tag": "once per project", "explanation": "init reads the code, asks only what it cannot infer (who uses it, what they must do), and saves PRODUCT.md. Every later command reads it. Run document once to save the current look in DESIGN.md." },
+    { "id": "critique", "lane": "imp", "col": 2, "type": "backend", "label": "critique", "sublabel": "scores + top fixes", "explanation": "critique reviews the screen with usability heuristics and ranks what to fix first. It does not change your code." },
+    { "id": "pick", "lane": "you", "col": 3, "type": "external", "icon": "decision", "label": "Pick one fix", "sublabel": "1 command + 1 target", "explanation": "Turn the top finding into one line: a command and a target. Example: /impeccable layout the orders table." },
+    { "id": "edits", "lane": "imp", "col": 4, "type": "backend", "label": "Agent edits", "sublabel": "layout, clarify, adapt", "explanation": "The command loads its own playbook, so the agent makes one kind of change to one target instead of guessing what 'make it pop' means." },
+    { "id": "hook", "lane": "checks", "col": 4, "type": "security", "label": "Design hook", "sublabel": "detector on each edit", "tag": "62 rules", "explanation": "The detector runs after every UI edit and hands findings back before the agent says it is done. In Hermes: hermes plugins enable impeccable-design-hook." },
+    { "id": "audit", "lane": "checks", "col": 5, "type": "security", "label": "audit", "sublabel": "P0 to P3 report", "explanation": "Before release, audit checks accessibility, performance, theming and phone layout, ranked P0 (blocking) to P3 (polish). Fix P0 and P1 first." },
+    { "id": "polish", "lane": "imp", "col": 5, "type": "backend", "label": "polish", "sublabel": "final pass", "explanation": "polish is the last quality pass before you ship: spacing, states, small inconsistencies." },
+    { "id": "ship", "lane": "you", "col": 5, "type": "external", "icon": "success", "label": "Ship it", "sublabel": "commit + push", "explanation": "Commit and push. Then go back to the next screen that feels off." }
+  ],
+  "edges": [
+    { "id": "spot-context", "from": "spot", "to": "context", "label": "first time" },
+    { "id": "context-critique", "from": "context", "to": "critique" },
+    { "id": "critique-pick", "from": "critique", "to": "pick", "label": "top 3 issues", "variant": "emphasis" },
+    { "id": "pick-edits", "from": "pick", "to": "edits", "label": "run it", "variant": "emphasis" },
+    { "id": "edits-hook", "from": "edits", "to": "hook", "label": "each edit", "variant": "dashed" },
+    { "id": "hook-audit", "from": "hook", "to": "audit", "label": "clean" },
+    { "id": "audit-polish", "from": "audit", "to": "polish", "label": "P0, P1 fixed" },
+    { "id": "polish-ship", "from": "polish", "to": "ship" }
+  ],
+  "cards": [
+    { "dot": "orange", "title": "The one-line formula", "items": ["/impeccable + command + one narrow target", "Example: /impeccable clarify the PO form errors"] },
+    { "dot": "slate", "title": "Review vs fix", "items": ["critique and audit only report; they change nothing", "Steer and Finish commands edit the code"] }
+  ]
+}

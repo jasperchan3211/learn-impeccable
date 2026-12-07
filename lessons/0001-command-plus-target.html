@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lesson 1 · Name the move, name the target · Learn Impeccable</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/impeccable.css">
+</head>
+<body>
+<main class="page">
+
+<header class="masthead">
+  <h1>Name the move, name the target</h1>
+  <p class="dek">"Make it look better" makes your agent guess. Impeccable gives you one word for each design move. Say the word, point at one screen, and the agent follows a playbook for that one job.</p>
+  <ul class="facts">
+    <li><b>Lesson 1</b> of Learn Impeccable</li>
+    <li><b>10 min</b></li>
+    <li>Goal: <a href="../index.html">better Jaserie app screens, fewer redo rounds</a></li>
+  </ul>
+</header>
+
+<section>
+  <h2>The one line to remember</h2>
+  <p>Every request has the same shape.<sup><a href="https://github.com/pbakaus/impeccable#how-it-works">1</a></sup> The narrower the target, the better the result: one section reviewed closely beats a whole page at a glance.<sup><a href="https://github.com/pbakaus/impeccable#how-it-works">1</a></sup></p>
+  <div class="formula" role="img" aria-label="Formula: /impeccable, plus one command, plus one narrow target. Example: /impeccable layout the orders table.">
+    <div class="tok"><span>Call</span><b>/impeccable</b></div>
+    <div class="plus" aria-hidden="true">+</div>
+    <div class="tok hot"><span>One command</span><b>layout</b></div>
+    <div class="plus" aria-hidden="true">+</div>
+    <div class="tok grow"><span>One narrow target</span><b>the orders table</b></div>
+  </div>
+  <p class="note">In Claude Code and Hermes type <code>/impeccable</code>. In Codex type <code>$impeccable</code>. Type it alone to see the menu.</p>
+</section>
+
+<section>
+  <h2>What it adds to your agent</h2>
+  <p>Three layers sit on top of Claude Code or Codex. You drive the top one. The bottom one runs by itself.<sup><a href="https://github.com/pbakaus/impeccable#why">1</a></sup></p>
+  <figure>
+    <div class="stack" role="img" aria-label="Layer stack. Top: commands, which you type. Middle: reviewer, critique and audit, which you ask for. Bottom: slop detector, 62 rules, runs automatically. Base: your coding agent.">
+      <div class="layer hot"><b>Commands</b><p>23 words for design moves: <code>bolder</code>, <code>layout</code>, <code>clarify</code>, <code>adapt</code>…</p><span class="who">You type</span></div>
+      <div class="layer"><b>Reviewer</b><p><code>critique</code> scores the design. <code>audit</code> ranks bugs P0 to P3. Neither changes code.</p><span class="who">You ask</span></div>
+      <div class="layer"><b>Slop detector</b><p>62 fixed rules catch AI tells (purple gradients, cards in cards, grey on colour). No AI, no API key.</p><span class="who">Runs itself</span></div>
+      <div class="base">Your coding agent: Claude Code · Codex · Hermes</div>
+    </div>
+    <figcaption>The detector runs after each UI edit once the design hook is on, so most slop is caught before the agent says "done".<sup><a href="https://impeccable.style/docs/hooks">2</a></sup></figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>The loop you repeat</h2>
+  <p>Set the context once per project. Then, for each screen: find what's wrong, fix one thing, check, ship.</p>
+  <figure>
+    <div class="loop four">
+      <ol class="loop-steps">
+        <li class="loop-node"><b>Set context</b><span><code>init</code> writes PRODUCT.md: who uses the app, what they must do.</span><span class="once">Once per project</span></li>
+        <li class="loop-node"><b>Find what's wrong</b><span><code>critique</code> one screen. It ranks the top fixes.</span></li>
+        <li class="loop-node hot"><b>Fix one thing</b><span>One command + one target, e.g. <code>layout</code> the orders table.</span></li>
+        <li class="loop-node"><b>Check, ship</b><span>Hook checks each edit. <code>audit</code>, then <code>polish</code> before release.</span></li>
+      </ol>
+      <div class="loop-return"><span>next screen</span></div>
+    </div>
+    <figcaption>Step 3 is where you get better with practice: picking the right word for the job.</figcaption>
+  </figure>
+  <div class="maplink">
+    <p>See every step, who does it, and what each check catches.</p>
+    <a class="btn" href="../diagrams/impeccable-workflow.html">Open the interactive map</a>
+  </div>
+</section>
+
+<section>
+  <h2>23 commands, five jobs</h2>
+  <p>You don't need all 23. Most weeks you'll use the two <b>Review</b> commands plus three or four fixers.<sup><a href="https://github.com/pbakaus/impeccable#24-commands">1</a></sup></p>
+  <figure>
+    <div class="panel" style="margin:0"><div data-diagram="groupbars"></div></div>
+    <figcaption>Commands per group. Review is small but it's where every round starts.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Practise: pick the word</h2>
+  <p class="note">Six real Jaserie problems. Tap the command you'd use. Right answers light up on the map and show the full line to type. Answers stay on this device; tap <i>Copy my answers</i> and send them to me.</p>
+  <div class="duo">
+    <div class="stick" data-diagram="cmdmap"></div>
+    <div class="panel">
+      <ul id="picker" class="picker" data-items='[
+        {"app":"fulfil.jaserie.com","q":"The orders table feels cramped: rows jammed together, no breathing room.","opts":["bolder","layout","animate","delight"],"a":"layout","target":"the orders table","why":"Spacing and rhythm are a layout job."},
+        {"app":"finance.jaserie.com","q":"Every number is the same grey. Overdue bills do not stand out.","opts":["quieter","distill","colorize","onboard"],"a":"colorize","target":"the overdue bills list","why":"colorize adds colour with a purpose to a grey screen."},
+        {"app":"ads.jaserie.com","q":"Before showing the new ads dashboard to the team, you want to know what is wrong with it.","opts":["polish","critique","overdrive","extract"],"a":"critique","target":"the ads dashboard","why":"critique reports and ranks problems; it changes nothing."},
+        {"app":"fulfil.jaserie.com","q":"The PO form just says Error 422 when the supplier field is empty.","opts":["typeset","layout","bolder","clarify"],"a":"clarify","target":"the PO form error messages","why":"clarify rewrites copy so errors name the problem and the fix."},
+        {"app":"fulfil.jaserie.com","q":"The stock page breaks on Val&#39;s phone: columns run off the screen.","opts":["adapt","animate","distill","shape"],"a":"adapt","target":"the stock page on phones","why":"adapt handles phones, tablets and screen sizes."},
+        {"app":"jaserie.com","q":"The cooling blanket landing page looks like every other AI-made site.","opts":["quieter","harden","bolder","audit"],"a":"bolder","target":"the cooling blanket hero","why":"bolder amplifies a safe, bland design."}]'></ul>
+      <div class="sorter-foot">
+        <button class="btn" type="button" data-copy-answers="pk-msg">Copy my answers</button>
+        <span class="note" id="pk-status"></span>
+        <span class="note" id="pk-msg" aria-live="polite"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Check yourself</h2>
+  <p class="note">Answer from memory. Recall is what makes it stick.</p>
+  <div class="quiz" data-q='{"q":"Which file does /impeccable init write?","a":["PRODUCT.md","DESIGN.md","BRAND.md","SKILL.md"],"c":0,"why":"init writes PRODUCT.md: who the app is for and what they must do. document writes DESIGN.md."}'></div>
+  <div class="quiz" data-q='{"q":"Before launch you want a P0 to P3 list of phone and accessibility bugs. Which command?","a":["critique","polish","audit","harden"],"c":2,"why":"audit is the technical report, ranked P0 (blocking) to P3 (polish)."}'></div>
+  <div class="quiz" data-q='{"q":"Which request will get the better result?","a":["/impeccable polish all of fulfil","/impeccable polish the PO form","/impeccable make fulfil nicer"],"c":1,"why":"One command and one narrow target. A single screen reviewed closely beats the whole app at a glance."}'></div>
+  <div class="quiz" data-q='{"q":"What does critique change in your code?","a":["Only spacing and layout","Nothing, it only reports","Fonts, colours and icons"],"c":1,"why":"critique and audit only report. You then pick the fix and run it."}'></div>
+</section>
+
+<div class="assignment">
+  <h2>Your task before Lesson 2</h2>
+  <ol>
+    <li><b>Do the picker and the quiz,</b> then tap <i>Copy my answers</i> and paste it to me in Telegram.</li>
+    <li><b>Set context on one real app.</b> In Orca, open the fulfil app workspace and ask Claude Code: <code>/impeccable init</code>. Answer its questions (about 5 minutes). If <code>/impeccable</code> isn't found, run <code>npx impeccable install</code> in that folder first and say yes to the hook.</li>
+    <li><b>Run one critique, change nothing.</b> <code>/impeccable critique the orders page</code> (or any one screen that bugs you). Paste its <b>top 3 issues</b> below and send them with your answers. In Lesson 2 we turn them into three one-line fixes.</li>
+  </ol>
+  <label class="note" for="task-notes" style="display:block;margin:6px 0">Top 3 issues from your critique</label>
+  <textarea id="task-notes" class="notes" placeholder="1. &#10;2. &#10;3. "></textarea>
+  <p style="margin:14px 0 0"><button class="btn" type="button" data-copy-answers="task-msg">Copy my answers</button> <span class="note" id="task-msg" aria-live="polite"></span></p>
+</div>
+
+<section>
+  <h2>Read next</h2>
+  <p><b>Impeccable docs: Improve an existing design.</b> The official walkthrough of the critique, then fix, loop. About 10 minutes. <a href="https://impeccable.style/docs">impeccable.style/docs</a></p>
+  <p>For quick review: <a href="../reference/cheatsheet.html">Impeccable cheat sheet</a> · <a href="../diagrams/impeccable-workflow.html">Interactive workflow map</a></p>
+  <div class="ask">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#bf4520" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 0 1 4.8 1c0 1.7-2.3 2-2.3 3.5M12 17h.01"/></svg>
+    <p>Not sure which command fits a screen? Ask me in Telegram with a screenshot. I'm your teacher for this.</p>
+  </div>
+</section>
+
+<footer class="sources">
+  <b>Sources</b>
+  <ol>
+    <li><a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable README: why, how it works, 24 commands</a></li>
+    <li><a href="https://impeccable.style/docs/hooks">Impeccable docs: automatic design checks</a></li>
+    <li><a href="https://impeccable.style/docs/critique">Impeccable docs: critique</a> · <a href="https://impeccable.style/docs/audit">audit</a> · <a href="https://impeccable.style/docs/context">context files</a></li>
+  </ol>
+  <nav class="lesson-nav"><span><a href="../index.html">Course home</a> · <b>Lesson 1</b> · Command + target</span><span>Next: Turn a critique into fixes</span></nav>
+</footer>
+
+</main>
+<script src="../assets/quiz.js"></script>
+<script src="../assets/impeccable.js"></script>
+</body>
+</html>
